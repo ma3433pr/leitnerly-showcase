@@ -14,7 +14,9 @@
 ### Changed
 - New review card: sentence first, then meaning and translation
 - Word bank redesigned as cards, with personal words and search in one place
-- Layouts improved for laptops and phones
+- Compact phone dashboard, with level, test result and progress in one card
+- Simpler sign-in page on phones, with the form on the first screen
+- Profiles open faster, and sign-in is more reliable on restricted networks
 - Simpler settings that save automatically
 
 ## 1.3.2 (2026-12-22)

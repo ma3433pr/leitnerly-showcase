@@ -26,10 +26,11 @@ Leitnerly helps Persian speakers build lasting English vocabulary. Each word mov
 | ![Review card showing the word generous, its meaning and a sentence](screenshots/desktop-review.png) | ![Word bank cards with synonyms and antonyms](screenshots/desktop-word-bank.png) |
 
 <p align="center">
-  <img src="screenshots/mobile-home.png" width="23%" alt="Dashboard on a phone">
-  <img src="screenshots/mobile-review.png" width="23%" alt="Review card on a phone">
-  <img src="screenshots/mobile-word-bank.png" width="23%" alt="Word bank on a phone">
-  <img src="screenshots/mobile-profile.png" width="23%" alt="Learner profile on a phone">
+  <img src="screenshots/mobile-home.png" width="19%" alt="Dashboard on a phone">
+  <img src="screenshots/mobile-progress.png" width="19%" alt="Daily quests, level and learning path on a phone">
+  <img src="screenshots/mobile-review.png" width="19%" alt="Review card on a phone">
+  <img src="screenshots/mobile-word-bank.png" width="19%" alt="Word bank on a phone">
+  <img src="screenshots/mobile-profile.png" width="19%" alt="Learner profile on a phone">
 </p>
 
 All names and numbers in the screenshots are sample data.
