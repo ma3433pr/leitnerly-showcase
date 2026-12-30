@@ -3,7 +3,7 @@
 ## 2.0.0 (2026-12-30)
 
 ### Added
-- Open sign-up with e-mail confirmation and 60 free days
+- Open sign-up with e-mail confirmation and 30 free days
 - Interactive stories and travel missions
 - Adaptive placement test from A1 to C1 with a review plan
 - Daily quests, streak gifts and weekly league prizes

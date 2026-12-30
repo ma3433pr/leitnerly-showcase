@@ -47,7 +47,7 @@ All names and numbers in the screenshots are sample data.
 
 ## Try it
 
-Create an account at [leitnerly.vercel.app](https://leitnerly.vercel.app). New accounts include 60 free days.
+Create an account at [leitnerly.vercel.app](https://leitnerly.vercel.app). New accounts include 30 free days.
 
 ## Rights
 
