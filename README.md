@@ -17,7 +17,7 @@ Leitnerly helps Persian speakers build lasting English vocabulary. Each word mov
 - **Placement test:** an adaptive test from A1 to C1 with a review plan
 - **Stories and travel English:** interactive scenes in which the learner makes choices
 - **Grammar and songs:** Persian explanations with short checks, and lessons built around well-known songs
-- **Motivation:** streaks with freezes, daily quests, a weekly league and profiles with avatars
+- **Motivation:** streaks with freezes, two daily quests, a weekly league, numbered badges for special days and profiles with avatars
 
 ## Screens
 

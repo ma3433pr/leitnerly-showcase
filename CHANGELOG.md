@@ -6,7 +6,8 @@
 - Open sign-up with e-mail confirmation and 30 free days
 - Interactive stories and travel missions
 - Adaptive placement test from A1 to C1 with a review plan
-- Daily quests, streak gifts and weekly league prizes
+- Two daily quests with a bonus for finishing both, streak gifts and weekly league prizes
+- A collection of numbered badges for special days
 - Learner profiles with avatars
 - Song lessons with practice games
 - Synonyms, antonyms with Persian meanings, and word forms in the word bank
@@ -17,6 +18,8 @@
 - Compact phone dashboard, with level, test result and progress in one card
 - Simpler sign-in page on phones, with the form on the first screen
 - Profiles open faster, and sign-in is more reliable on restricted networks
+- A day covered by a freeze now counts in the streak
+- New Persian typeface, Estedad, and shorter song cards
 - Simpler settings that save automatically
 
 ## 1.3.2 (2026-12-22)
