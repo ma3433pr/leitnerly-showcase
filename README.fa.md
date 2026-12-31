@@ -4,7 +4,7 @@
 
 **وب‌اپ فارسی برای یادگیری انگلیسی با مرور فاصله‌دار، داستان و بازی**
 
-[ورود به برنامه](https://leitnerly.vercel.app) · [تازه‌های نسخه‌ی ۲](CHANGELOG.md) · [English](README.md)
+[ورود به برنامه](https://leitnerly.ir) · [آدرس دوم](https://leitnerly.vercel.app) · [تازه‌های نسخه‌ی ۲](CHANGELOG.md) · [English](README.md)
 
 ![داشبورد لایتنرلی](screenshots/desktop-home.png)
 

@@ -2,7 +2,7 @@
 
 **A Persian-first web app for learning English with spaced repetition, stories and games.**
 
-[Open the app](https://leitnerly.vercel.app) · [What's new in 2.0.0](CHANGELOG.md) · [نسخه‌ی فارسی](README.fa.md)
+[Open the app](https://leitnerly.ir) · [What's new in 2.0.0](CHANGELOG.md) · [نسخه‌ی فارسی](README.fa.md)
 
 ![Leitnerly dashboard with today's reviews and daily quests](screenshots/desktop-home.png)
 
@@ -48,7 +48,7 @@ All names and numbers in the screenshots are sample data.
 
 ## Try it
 
-Create an account at [leitnerly.vercel.app](https://leitnerly.vercel.app). New accounts include 30 free days.
+Create an account at [leitnerly.ir](https://leitnerly.ir) or [leitnerly.vercel.app](https://leitnerly.vercel.app). New accounts include 30 free days.
 
 ## Rights
 
